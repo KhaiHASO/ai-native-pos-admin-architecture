@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env.local
+.env.*.local
+data/*.db
+data/*.db-wal
+data/*.db-shm
+.DS_Store

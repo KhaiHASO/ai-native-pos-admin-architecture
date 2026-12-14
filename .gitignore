@@ -1,0 +1,30 @@
+# Environment & Secrets (NEVER commit real API keys)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Keep example env templates tracked
+!.env.example
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local SQLite databases (auto-generated on first boot)
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
